@@ -1,0 +1,9 @@
+{
+  "name": "autocode-testbed",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/test.js",
+    "build": "echo 'no build step'"
+  }
+}
