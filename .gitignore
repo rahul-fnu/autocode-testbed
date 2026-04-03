@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/
+.env
+.env.*
+!.env.example
+*.log
+npm-debug.log*
+coverage/
+.nyc_output/
+*.tsbuildinfo
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.DS_Store
+Thumbs.db
