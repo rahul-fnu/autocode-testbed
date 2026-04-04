@@ -3,7 +3,10 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "test": "node tests/test.js",
+    "test": "node --import tsx tests/test.js",
     "build": "echo 'no build step'"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0"
   }
 }
