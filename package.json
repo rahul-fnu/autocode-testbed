@@ -5,5 +5,8 @@
   "scripts": {
     "test": "node tests/test.js",
     "build": "echo 'no build step'"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0"
   }
 }
