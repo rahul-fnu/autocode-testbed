@@ -1,0 +1,15 @@
+# Per-repo autocode config
+prompt: |
+  You are working on the autocode-testbed project.
+  Always add a comment "// autocode" at the top of any new file you create.
+  Prefer concise implementations.
+
+base: main
+
+agent:
+  maxIterations: 5
+
+docker:
+  image: node:20
+  setup:
+    - "echo 'repo-level setup ran' > /tmp/repo-setup-proof.txt"
